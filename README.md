@@ -8,7 +8,7 @@ Santa Maria é o maior município do interior gaúcho e concentra uma rede escol
 
 ### 📄 Apresentação e slides
 
-Este projeto foi desenvolvido e apresentado como parte da disciplina de Metodologia Científica, na Universidade Franciscana (UFN), sob orientação da professora Daniele Dias de Oliveira Bertagnoli.  
+Este projeto, após sua produção realizada, foi apresentado como parte da disciplina de Metodologia Científica, na Universidade Franciscana (UFN), sob orientação da professora Daniele Dias de Oliveira Bertagnoli.  
 A apresentação teve como objetivo expor os resultados, a metodologia utilizada e as principais contribuições do estudo.  
   
 Os materiais utilizados durante a apresentação, incluindo os slides e o artigo científico, estão disponíveis no repositório:  
