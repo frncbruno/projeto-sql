@@ -6,6 +6,16 @@ Santa Maria é o maior município do interior gaúcho e concentra uma rede escol
 
 ---
 
+### 📄 Apresentação e slides
+
+Este projeto foi desenvolvido e apresentado como parte da disciplina de Metodologia Científica, na Universidade Franciscana (UFN), sob orientação da professora Daniele Dias de Oliveira Bertagnoli.  
+A apresentação teve como objetivo expor os resultados, a metodologia utilizada e as principais contribuições do estudo.  
+  
+Os materiais utilizados durante a apresentação, incluindo os slides e o artigo científico, estão disponíveis no repositório:
+📂 [Acessar arquivos da apresentação e do artigo](https://github.com/frncbruno/projeto-sql/tree/main/artigo).
+
+---
+
 ## ⚙️ Metodologia
 
 ## 0. Criação da database
