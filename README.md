@@ -12,7 +12,7 @@ Este projeto foi desenvolvido e apresentado como parte da disciplina de Metodolo
 A apresentação teve como objetivo expor os resultados, a metodologia utilizada e as principais contribuições do estudo.  
   
 Os materiais utilizados durante a apresentação, incluindo os slides e o artigo científico, estão disponíveis no repositório:  
-📂 [Acessar arquivos da apresentação e do artigo](https://github.com/frncbruno/projeto-sql/tree/main/artigo).
+📂 [Acessar arquivos da apresentação e do artigo](https://github.com/frncbruno/projeto-sql/tree/main/artigo)
 
 ---
 
